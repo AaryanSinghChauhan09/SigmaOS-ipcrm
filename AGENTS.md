@@ -1,4 +1,4 @@
-# AGENTS.md — SigmaOS-SigmaOS-ipcrm
+# AGENTS.md — SigmaOS-ipcrm
 
 ## Build & Test
 

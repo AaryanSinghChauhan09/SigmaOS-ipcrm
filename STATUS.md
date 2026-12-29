@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-SigmaOS-ipcrm
+# STATUS — SigmaOS-ipcrm
 
 - Port of util-linux 2.41.3 `sys-utils/ipcrm.c` (544 lines) — removes
   SysV shared memory, message queues and semaphore arrays by id or
