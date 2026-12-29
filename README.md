@@ -1,4 +1,4 @@
-# SigmaOS-ipcrm
+# SigmaOS-SigmaOS-ipcrm
 
 `ipcrm` — remove System V and POSIX IPC objects. Faithful Rust
 port of the util-linux `ipcrm(8)` tool (2.41.3), verified
