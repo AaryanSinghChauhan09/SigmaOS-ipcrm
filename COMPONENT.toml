@@ -1,0 +1,14 @@
+[component]
+name = "SigmaOS-ipcrm"
+version = "0.1.0"
+description = "ipcrm — remove System V and POSIX IPC objects (util-linux port)"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-ipcrm"
+
+[contract]
+provides = ["sigmaos-ipcrm"]
+depends_on = []
+
+[maturity]
+level = "stable"
+tested = true
