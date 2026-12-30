@@ -80,9 +80,10 @@ Maintainer: SigmaOS Contributors <sigmaos@users.noreply.github.com>
 Section: utils
 Priority: optional
 Depends: libc6
-Description: sigmaos-ipcrm removes System V IPC objects (shared memory segments,
- semaphore sets, message queues) selected by id or key. Faithful port
- of util-linux ipcrm(1) with --all and json-ish status reporting.
+Description: Remove System V and POSIX IPC objects
+ sigmaos-ipcrm is a faithful port of util-linux ipcrm(8): remove
+ shared memory segments, message queues, and semaphores by id
+ or key, including POSIX IPC objects.
 EOF
 
 mkdir -p "$OUT"
