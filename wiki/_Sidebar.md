@@ -1,6 +1,7 @@
 ## SigmaOS-ipcrm
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-ipcrm — Development Plan
 - [ipcrm_Wiki](ipcrm_Wiki.md) — SigmaOS-ipcrm Component Wiki
 
 ## Fleet
