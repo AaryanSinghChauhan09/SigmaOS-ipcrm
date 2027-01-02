@@ -1,0 +1,1 @@
+**SigmaOS-ipcrm** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-ipcrm) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-ipcrm/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
